@@ -1,6 +1,6 @@
 Corregido:
 
-* EDT:
+* EDT: https://drive.google.com/drive/my-drive
 
 * Gantt:[Diagrama de Gantt](https://www.tomsplanner.es/public/grupo1-ft-sw2)
 
