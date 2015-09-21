@@ -1,6 +1,6 @@
 Corregido:
 
-* EDT:[EDT] (https://drive.google.com/drive/my-drive)
+* EDT:[EDT] (https://drive.google.com/a/aloe.ulima.edu.pe/file/d/0B50KsPfj7fxpLWlIalVnbjR1eGc/view?ts=56009211)
 
 * Gantt:[Diagrama de Gantt](https://www.tomsplanner.es/public/grupo1-ft-sw2)
 
