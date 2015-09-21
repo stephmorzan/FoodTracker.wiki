@@ -2,7 +2,7 @@ Corregido:
 
 * EDT:
 
-* Gantt:
+* Gantt:[Diagrama de Gantt](https://www.tomsplanner.es/public/grupo1-ft-sw2)
 
 * Plan de Riesgos:[Plan de Riesgos](https://docs.google.com/a/ulima.pe/document/d/1Ith9i-EXomwnS1ILyORv6Nh30YNGRBWimVkYPT5T47E/edit?usp=sharing)
 
@@ -12,6 +12,6 @@ Corregido:
 
 * Prototipos: [Prototipos](https://docs.google.com/document/d/1Oer11egOp6n2ewtLEy2mgVG7OXfiONJ61p_h9vdWKrA/edit?usp=sharing)
 
-* Diagrama de Casos de Uso: 
+* Diagrama de Casos de Uso: [DCUS](https://drive.google.com/open?id=0B5MGHtNVYqv7aDdldnV5bGx2VUgtc0pCc0UxdldyRzRYalJj)
 
 Modelo de Dominio: [Modelo de Dominio](https://drive.google.com/a/ulima.pe/file/d/0B9tpSWkCGChGSEdWN1IzQ3BQU3NYRWVXR2Y2dVN6cGV2ZkM4/view?usp=sharing)
