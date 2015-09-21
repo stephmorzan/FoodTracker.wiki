@@ -1,1 +1,1 @@
-Welcome to the FoodTracker wiki!
+FoodTracker: tu foodtruck al alcance de tu mano.
