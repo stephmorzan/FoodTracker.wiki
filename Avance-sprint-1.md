@@ -14,4 +14,4 @@ Corregido:
 
 * Diagrama de Casos de Uso: [DCUS](https://drive.google.com/open?id=0B5MGHtNVYqv7aDdldnV5bGx2VUgtc0pCc0UxdldyRzRYalJj)
 
-Modelo de Dominio: [Modelo de Dominio](https://drive.google.com/a/ulima.pe/file/d/0B9tpSWkCGChGSEdWN1IzQ3BQU3NYRWVXR2Y2dVN6cGV2ZkM4/view?usp=sharing)
+Modelo de Dominio: [Modelo de Dominio](https://drive.google.com/file/d/0B5MGHtNVYqv7aDdldnV5bGx2VUgtc0pCc0UxdldyRzRYalJj/view?usp=sharing)
