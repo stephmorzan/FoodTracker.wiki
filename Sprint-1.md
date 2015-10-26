@@ -14,6 +14,5 @@ Se creó en el Android los perfiles. Se recomienda tener una clase padre llamada
 
 
 Issues:
-
 Para este Sprint 1, tuvimos problemas y retrasos por ello en día lunes 5 de octubre no culminamos con lo que prometimos debido a que los integrantes del grupo estuvieron ocupados en otras labores: estudiar para prácticas integradas, cumplir con sus horarios de prácticas pre profesionales, etc.
 Tuvimos la oportunidad de presentarlo hasta el día 26 de octubre, comprometiéndonos a realizar las historias de usuario que prometimos, tuvimos algunos percances como semana de exámenes parciales y semana universitaria, por lo cual se nos fue difícil de reunirnos.
