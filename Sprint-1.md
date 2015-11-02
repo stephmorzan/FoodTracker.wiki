@@ -6,7 +6,7 @@ Acta de Reunión: [Acta de Reunión]
 Modelo de Datos: [Modelo de Datos](https://docs.google.com/document/d/1o3dL_majZ8jckJX21FSoJu4NvRVSYhKxro61_RIxKHI/edit)
 
 Diagrama de secuencia de caso de uso complejo: [Diagrama de secuencia de caso de uso complejo]
-(https://docs.google.com/drawings/d/1uyhwfsFfpxyN-3UsxJRpIQt1QESxF5TxfAULT3dfxt8/edit)
+(https://docs.google.com/document/d/1Kgj0Owq1RB4T7vMn0XBOb9jC-GmSmjtTdCexp6gLY4c/edit)
 
 Documento de Comunicación:[Documento de Comunicación](https://docs.google.com/document/d/1mK64EprbiHKr-vOnd2uLhy8EtS6wOhDyVs7BCXhXmBs/edit)
 
