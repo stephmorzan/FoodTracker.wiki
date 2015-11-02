@@ -8,7 +8,7 @@
 
 * Sprint Backlog: [Sprint 1](https://docs.google.com/a/ulima.pe/spreadsheets/d/1P6y_3btQK8iueJerhLTzdyMCv5eFcdXvlkkc2J33pUs/edit?usp=sharing)
 
-* Diagrama de Casos de Uso: [DCUS](https://docs.google.com/drawings/d/1GGvJsVacuMi85KApKEnD0JIb-iO96RSl6sl9Gc_q3ZU/edit)
+* Diagrama de Casos de Uso: [DCUS](https://docs.google.com/document/d/1YeyOy1RMPhgUxhkI61KZCt0h7EHX2o2v7ftHeY2vtFQ/edit)
 
 * Prototipos:[Prototipos](https://docs.google.com/document/d/1Oer11egOp6n2ewtLEy2mgVG7OXfiONJ61p_h9vdWKrA/edit?usp=sharing)
 
