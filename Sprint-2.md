@@ -1,4 +1,11 @@
-Documento de Arquitectura: [Documento de Arquitectura]()
+Arquitectura en grande: [Arquitectura en grande](https://docs.google.com/drawings/d/1ECeeFFGZOd7I5UWqMpuoE2G5e4eUx1QMxUU4Si7LWus/edit?usp=sharing)
+
+Diagrama de secuencia de caso de uso complejo: [Diagrama de secuencia de caso de uso complejo]
+(https://docs.google.com/document/d/1Kgj0Owq1RB4T7vMn0XBOb9jC-GmSmjtTdCexp6gLY4c/edit)
+ 
+
+Documento de Comunicación:[Documento de Comunicación]
+(https://docs.google.com/document/d/1mK64EprbiHKr-vOnd2uLhy8EtS6wOhDyVs7BCXhXmBs/edit)
 
 Actas de reunión Scrum Weekly: [Actas de reunión Scrum Weekly]
 (https://docs.google.com/document/d/1B1FwxvP-1G0ODaO6KX0doeM81uP5kYDIZCNQfwMxqgU/edit)
@@ -15,7 +22,7 @@ DCUS: [DCUS]
 Diagrama Entidad Relación: [Diagrama Entidad Relación]
 (https://docs.google.com/document/d/154h-ksNOeSPU-sDwkYdHj9-DwCnyzCU_o8JuKgSqSzI/edit)
 
-Datos de configuración de la Base de Datos:*diana validar
+Datos de configuración de la Base de Datos:**diana validar
 
 username: b3693d12c2c8c9
 password: 123f4e4b
