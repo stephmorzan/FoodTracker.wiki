@@ -13,6 +13,12 @@ Actas de reunión Scrum Weekly: [Actas de reunión Scrum Weekly]
 Artefactos de la retrospectiva ágil del proyecto: [Artefactos de la retrospectiva ágil del proyecto]
 (https://drive.google.com/drive/folders/0B3j-79gSpEuiV0tZMmFYNE5sT0U)
 
+Documento de Comunicación: [Documento de Comunicación]
+(https://drive.google.com/drive/folders/0B3j-79gSpEuiV0tZMmFYNE5sT0U)
+
+Flujo de Pantallas: [Flujo de Pantallas]
+(https://drive.google.com/drive/folders/0B3j-79gSpEuiV0tZMmFYNE5sT0U)
+
 Imágenes del sprint 1: [Imágenes del sprint 1]
 (https://drive.google.com/drive/folders/0B3j-79gSpEuiV0tZMmFYNE5sT0U)
 
