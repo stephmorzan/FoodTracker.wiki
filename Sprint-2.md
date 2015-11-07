@@ -28,7 +28,7 @@ DCUS: [DCUS]
 Diagrama Entidad Relación: [Diagrama Entidad Relación]
 (https://docs.google.com/document/d/154h-ksNOeSPU-sDwkYdHj9-DwCnyzCU_o8JuKgSqSzI/edit)
 
-Datos de configuración de la Base de Datos:**diana validar
+Datos de configuración de la Base de Datos:
 
 username: b3693d12c2c8c9
 password: 123f4e4b
