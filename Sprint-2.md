@@ -30,5 +30,6 @@ Diagrama Entidad Relación: [Diagrama Entidad Relación]
 
 Datos de configuración de la Base de Datos:
 
+hostname: us-cdbr-iron-east-03.cleardb.net
 username: b3693d12c2c8c9
 password: 123f4e4b
