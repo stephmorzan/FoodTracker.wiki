@@ -12,6 +12,6 @@ Corregido:
 
 * Prototipos: [Prototipos](https://docs.google.com/document/d/1Oer11egOp6n2ewtLEy2mgVG7OXfiONJ61p_h9vdWKrA/edit?usp=sharing)
 
-* Diagrama de Casos de Uso: [DCUS](https://drive.google.com/open?id=0B5MGHtNVYqv7aDdldnV5bGx2VUgtc0pCc0UxdldyRzRYalJj)
+* Diagrama de Casos de Uso: [DCUS](https://docs.google.com/document/d/1YeyOy1RMPhgUxhkI61KZCt0h7EHX2o2v7ftHeY2vtFQ/edit)
 
 Modelo de Dominio: [Modelo de Dominio](https://drive.google.com/file/d/0B5MGHtNVYqv7aDdldnV5bGx2VUgtc0pCc0UxdldyRzRYalJj/view?usp=sharing)
