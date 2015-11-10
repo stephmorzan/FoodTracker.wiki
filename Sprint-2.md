@@ -33,3 +33,6 @@ Datos de configuración de la Base de Datos:
 hostname: us-cdbr-iron-east-03.cleardb.net
 username: b3693d12c2c8c9
 password: 123f4e4b
+
+Imágenes del sprint 2: [Imágenes del sprint 2]
+(https://docs.google.com/document/d/1VxlMg39SMZP2ibTxiwxgjXRv4urVxsGqMYNEWy2eT2o/edit)
