@@ -11,8 +11,8 @@ Documento de arquitectura: [Documento de arquitectura]
 Documento de Comunicación: [Documento de Comunicación]
 (https://docs.google.com/document/d/1mK64EprbiHKr-vOnd2uLhy8EtS6wOhDyVs7BCXhXmBs/edit)
 
-Actas de reunión Scrum Weekly: [Actas de reunión Scrum Weekly]
-(https://drive.google.com/open?id=0B7C_F_J2n0HncXNmcDJVYk5mRDA)
-(https://drive.google.com/open?id=0B7C_F_J2n0HnQ25mNW53Q1MwazA)
+Actas de reunión Scrum Weekly: 
+[Actas de reunión Scrum Weekly] (https://drive.google.com/open?id=0B7C_F_J2n0HncXNmcDJVYk5mRDA)
+[Whatsapp](https://drive.google.com/open?id=0B7C_F_J2n0HnQ25mNW53Q1MwazA)
 
 Plan de pruebas
