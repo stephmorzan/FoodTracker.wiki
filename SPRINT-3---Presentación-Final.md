@@ -16,3 +16,6 @@ Actas de reunión Scrum Weekly:
 [Whatsapp](https://drive.google.com/open?id=0B7C_F_J2n0HnQ25mNW53Q1MwazA)
 
 Plan de pruebas
+
+Canvas : [Canvas ]
+(https://canvanizer.com/canvas/ldRvzaovdXE)
